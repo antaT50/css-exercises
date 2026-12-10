@@ -4,15 +4,19 @@ html, body {
   height: 100%;
 }
 
-body {
+body 
+
+{
   font-family: Roboto, sans-serif;
   margin: 0;
   background: #aaa;
   color: #333;
   /* I'll give you this one for free lol */
+  
   display: flex;
   align-items: center;
   justify-content: center;
+  
 }
 
 .modal {
@@ -20,6 +24,10 @@ body {
   width: 480px;
   border-radius: 10px;
   box-shadow: 2px 4px 16px rgba(0,0,0,.2);
+  padding: 12px;
+  gap: 20px;
+  display: flex;
+  
 }
 
 .icon {
@@ -33,6 +41,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
 .close-button {
@@ -48,6 +57,7 @@ body {
   justify-content: center;
   border: 1px solid #eee;
   padding: 0;
+  
 }
 
 button {
@@ -67,3 +77,36 @@ button.cancel {
   border: 1px solid #ddd;
   color: royalblue;
 }
+
+
+
+
+.header{
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+         
+  justify-content: space-between;
+  align-items: center;
+margin-bottom: 8px;
+
+}
+  .text{
+    margin-bottom: 16px;
+  }
+
+  .modal{
+    outline: 3px solid red;
+  }
+  .icon{
+    outline: 3px solid orange;
+  }
+  .header{
+    outline: 3px solid blue;
+  }
+  .container{
+    outline: 3px solid green;
+  }
+  .close-button{
+    outline:3px solid greenyellow ;
+  }

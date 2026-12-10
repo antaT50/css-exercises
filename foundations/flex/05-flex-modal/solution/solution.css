@@ -93,3 +93,13 @@ button.cancel {
 .text {
   margin-bottom: 16px;
 }
+
+.modal{
+    outline: 3px solid red;
+  }
+  .icon{
+    outline: 3px solid orange;
+  }
+  .header{
+    outline: 3px solid blue;
+  }
